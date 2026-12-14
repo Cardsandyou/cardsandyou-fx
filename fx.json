@@ -2,8 +2,8 @@
   "pair": "USD/TWD",
   "buy": null,
   "sell": null,
-  "mid": 33.0729,
-  "posted": "2026/12/13 08:02",
+  "mid": 33.0625,
+  "posted": "2026/12/14 08:02",
   "source": "備援：ExchangeRate-API（臺灣銀行暫時無法取得）",
-  "fetched": "2026/12/14 07:43"
+  "fetched": "2026/12/15 00:19"
 }
